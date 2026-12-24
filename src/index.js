@@ -202,6 +202,7 @@ async function jsPDFInvoiceTemplate(props) {
     contact: {
       label: props.contact?.label || "",
       name: props.contact?.name || "",
+      referenceId: props.contact?.referenceId?.trim(),
       billingAddress: {
         label: props.contact?.billingAddress?.label || "",
         address: props.contact?.billingAddress?.address || "",
@@ -603,8 +604,9 @@ async function jsPDFInvoiceTemplate(props) {
   doc.setFontSize(pdfConfig.headerTextSize - 7);
   let customerNameHeight = 0;
   if (param.contact.name) {
+    const { name, referenceId } = param.contact;
     const customerName = splitTextAndGetHeight(
-      param.contact.name,
+      referenceId ? `${name}\nReference ID: ${referenceId}` : name,
       pageWidth / 2
     );
     doc.text(10, currentHeight, customerName.text);
