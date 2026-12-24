@@ -131,6 +131,7 @@ declare function jsPDFInvoiceTemplate(props: {
   contact?: {
     label?: string;
     name?: string;
+    referenceId?: string;
     address?: string;
     phone?: string;
     email?: string;

@@ -39,7 +39,7 @@
 
 				<tr>
 					<td style="padding-top: 20px;">
-                            <p style="font-weight: bold; font-size: larger; padding-bottom: 10px;">{{payer.name}}</p>
+                            <p style="font-weight: bold; font-size: larger; padding-bottom: 10px;">{{payer.name}}{{#if payer.name}}{{#if payer.referenceId}}<br><span style="font-weight: normal; overflow-wrap: anywhere;">Reference ID: {{payer.referenceId}}</span>{{/if}}{{/if}}</p>
                             {{#if payer.address.line1}}<p>{{payer.address.line1}}</p>{{/if}}
                             {{#if payer.address.line2}}<p>{{payer.address.line2}}</p>{{/if}}
                             <p>{{payer.address.city}} {{#if payer.address.postalCode}}{{payer.address.postalCode}}{{/if}}</p>

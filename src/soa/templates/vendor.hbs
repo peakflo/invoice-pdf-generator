@@ -170,6 +170,7 @@
 			<div class="party">
 				<div class="eyebrow">Vendor</div>
 				<div class="party-name">{{vendor.name}}</div>
+				{{#if vendor.name}}{{#if vendor.referenceId}}<div style="overflow-wrap: anywhere;">Reference ID: {{vendor.referenceId}}</div>{{/if}}{{/if}}
 				<div class="address">
 					{{#with vendor.address}}{{line1}}{{#if line2}}<br />{{line2}}{{/if}}<br />{{city}} {{state}} {{postalCode}}<br />{{country}}{{/with}}
 				</div>
