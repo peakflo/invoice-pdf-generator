@@ -1,12 +1,12 @@
 {{! statement details }}
 {{#each currencies}}
   {{#each subsidiaries}}
-    <table id='items-list' style='border-collapse: collapse;'>
+    <table id='items-list' width='100%' style='width: 100%; border-collapse: collapse;'>
       <colgroup>
-        <col style='width: 15%; border: 1px solid black;' />
-        <col style='width: 35%; border: 1px solid black;' />
-        <col style='width: 15%; border: 1px solid black;' />
-        <col span='3' style='width: 15%; border: 1px solid black;' />
+        <col style='width: 12%; border: 1px solid black;' />
+        <col style='width: 40%; border: 1px solid black;' />
+        <col style='width: 12%; border: 1px solid black;' />
+        <col span='3' style='width: 12%; border: 1px solid black;' />
       </colgroup>
       <thead>
         <tr style='height: 50px;'>
@@ -40,15 +40,15 @@
             ><span style="font-weight: normal;">{{dueDate}}</span></td>
             <td
               class='txt-right'
-              style='border: 1px solid black;'
+              style='border: 1px solid black; white-space: nowrap;'
             ><span style="font-weight: normal;">{{numberFormat amount}}</span></td>
             <td
               class='txt-right'
-              style='border: 1px solid black;'
+              style='border: 1px solid black; white-space: nowrap;'
             ><span style="font-weight: normal;">{{numberFormat payments}}</span></td>
             <td
               class='txt-right'
-              style='border: 1px solid black;'
+              style='border: 1px solid black; white-space: nowrap;'
             ><span style="font-weight: normal;">{{numberFormat balance}}</span></td>
           </tr>
         {{/each}}
@@ -58,7 +58,7 @@
   <br />
 
   {{! item list total }}
-  <table id='items-list-total'>
+  <table id='items-list-total' width='100%' style='width: 100%;'>
     <tr>
       <td>
         <p>Balance Due {{currency}} {{numberFormat totalBalanceDue}}</p>
